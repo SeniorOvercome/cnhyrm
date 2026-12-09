@@ -1,0 +1,24 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+﻿# --- Next.js / Node ---
+node_modules/
+.next/
+out/
+dist/
+
+# --- logs ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# --- env (do NOT commit secrets) ---
+.env
+.env.*
+!.env.example
+
+# --- misc ---
+.DS_Store
+.vscode/
+.idea/
+
+/lib/generated/prisma
